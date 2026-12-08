@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        body{
+            margin:0;
+            display:flex;
+            height:100vh;
+            justify-content:center;
+            align-items:center;
+            background-color:#22c413;
+        }
+        .cube{
+            position:relative;
+            width:150px;
+            height:150px;
+            transform-style: preserve-3d;
+            animation: rotate 5s infinite linear;
+        }
+        .face{
+            position:absolute;
+            width:150px;
+            height:150px;
+            background: rgba(255,255,255,0.1);
+            border:2px solid #b91111;
+            text-align:center;
+            line-height:150px;
+            font-size:20px;
+            color:#2219d5;
+        }
+        .front{transform:translateZ(75px);background: red;}
+        .back{transform:rotateY(180deg) translateZ(75px);background: rgb(218, 6, 137);}
+        .right{transform:rotateY(90deg) translateZ(75px);background: rgb(6, 13, 218);}
+        .left{transform:rotateY(-90deg) translateZ(75px);background: rgb(133, 197, 24);}
+        .top{transform:rotateX(90deg) translateZ(75px);background: rgb(3, 159, 162);}
+        .bottom{transform:rotateX(-90deg) translateZ(75px);background: rgb(190, 218, 6);}
+        @keyframes rotate{
+            from{transform:rotateX(0deg)rotateY(0deg);}
+            to{transform: rotateX(360deg)rotateY(360deg);}
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="cube">
+        <div class="face front">front</div>
+        <div class="face back">back</div>
+        <div class="face right">right</div>
+        <div class="face left">left</div>
+        <div class="face top">top</div>
+        <div class="face bottom">bottom</div>
+    </div>
+    
+</body>
+</html>

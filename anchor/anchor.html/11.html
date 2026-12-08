@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        display: flex;
+        flex-direction: row-reverse;
+        flex-wrap: wrap;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-content: space-between;
+        background-color: lightblue;
+    }
+    .box{
+        background-color: steelblue;
+        color: white;
+        padding: 20px;
+        margin: 10px; 
+       }
+    div{
+        width:150px;
+        border:1px solid #000000;
+    visibility:hidden;}
+
+    div.a{
+        overflow-wrap:normal;
+    }
+
+    div.b{
+        overflow-wrap:break-word;
+    }
+
+    div.c{
+        overflow-wrap:anywhere;
+    }
+    
+</style>
+<body>
+    <h1>The overflow-wrap property</h1>
+    <h2>overflow-wrap:normal(default)</h2>
+    <div class="a">This div contains a very long word:thisisaveryveryveryverylongword will not break and wrap to the next line.</div>
+
+     <h2>overflow-wrap:break-word</h2>
+    <div class="b">This div contains a very long word:thisisaveryveryveryverylongword will not break and wrap to the next line.</div>
+
+     <h2>overflow-wrap:anywhere</h2>
+    <div class="c">This div contains a very long word:thisisaveryveryveryverylongword will not break and wrap to the next line.</div>
+
+
+</body>
+</html>

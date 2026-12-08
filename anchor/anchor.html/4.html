@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element</title>
+    <style>.parent p{color:blue;}</style>
+    <style>div p{color:green;}</style>
+    <style>div>p {color:red;}</style>
+</head>
+<body>
+     <div class="parent"> <p>Child paragraph</p></div>
+     <div>
+        <section>
+            <p>Paragraph inside section inside div</p>
+        </section>
+     </div>
+     <div>
+        <p>direct child paragraph</p>
+        <section>
+            <p>nested paragraph</p>
+        </section>
+     </div>
+    
+</body>
+</html>
